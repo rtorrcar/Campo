@@ -164,6 +164,55 @@ textarea{resize:none}
 .ravaz-l{font-size:9px;opacity:.6;margin-top:2px}
 .ravaz-i{font-size:11px;opacity:.8;margin-top:4px}
 /* PLUVIO */
+.mu-card{background:#fff;border-radius:12px;padding:14px;margin-bottom:10px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.mu-tit{font-size:16px;font-weight:700;color:var(--v)}
+.mu-sub{font-size:13px;color:#555;margin-top:2px;font-weight:600}
+.mu-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:8px}
+.mu-map{font-size:20px;text-decoration:none}
+.mu-hint{font-size:13px;color:#555;line-height:1.4;margin:4px 0 10px}
+.mu-f{margin-bottom:9px}
+.mu-f label,#p-lab .ff label,#p-fichas .ff label{font-size:12px;font-weight:700;color:#3A3A3A;display:block;margin-bottom:4px;font-family:Georgia,serif;letter-spacing:0;text-transform:none}
+.mu-f input,.mu-f select,.mu-f textarea{font-size:15px;padding:10px;font-weight:600}
+.mu-big{width:100%;padding:16px;border:none;border-radius:12px;background:var(--v);color:#fff;font-size:18px;font-weight:700;cursor:pointer;margin-top:6px}
+.mu-big:disabled{opacity:.6}
+.mu-btn{width:100%;padding:11px;border:none;border-radius:10px;background:var(--v);color:#fff;font-size:14px;font-weight:700;cursor:pointer;margin-top:6px}
+.mu-btn2{background:#fff;color:var(--v);border:2px solid var(--v)}
+.mu-del{width:100%;margin-top:10px;padding:9px;border:none;background:#FDECEA;color:#B03A2E;border-radius:10px;font-weight:700;font-size:13px;cursor:pointer}
+.mu-live{background:var(--v);color:#fff;border-radius:14px;padding:16px;margin-bottom:12px}
+.mu-live-t{font-size:20px;font-weight:700}
+.mu-live-s{font-size:14px;color:#E8E2D2;margin:4px 0 6px;font-weight:600}
+.mu-pend{font-size:14px;font-weight:700;color:#9A6400;background:#FEF5E7;padding:8px 10px;border-radius:8px;margin-bottom:4px}
+.mu-vals{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:15px;margin:4px 0 8px}
+.mu-vals span,.mu-cata span{display:block;font-size:11px;color:#666;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.mu-cata{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:14px;border-top:1px solid var(--cd);padding-top:8px;margin-top:6px}
+.mu-nota{font-size:14px;font-style:italic;color:#333;margin-top:8px}
+.mu-tag{display:inline-block;font-size:13px;font-weight:700;padding:5px 9px;border-radius:8px;margin:2px 0 6px}
+.mu-form{border-top:2px solid var(--cd);margin-top:10px;padding-top:6px}
+.mu-h{font-size:15px;font-weight:700;color:var(--v);margin:14px 0 8px}
+.mu-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.mu-chip{padding:7px 11px;border-radius:18px;border:2px solid var(--cd);background:#fff;font-size:13px;font-weight:700;color:#444;cursor:pointer;font-family:Georgia,serif}
+.mu-chip.on{background:var(--v);border-color:var(--v);color:#fff}
+.mu-row{display:flex;gap:6px;align-items:stretch}
+.mu-row input,.mu-row textarea{flex:1}
+.mu-mic{width:44px;border:none;border-radius:10px;background:var(--cd);font-size:18px;cursor:pointer}
+.mu-mic.rec{background:#C0392B;color:#fff}
+.mu-svg{width:100%;height:auto;display:block}
+.mu-ley{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;font-weight:700;margin-top:6px}
+.mu-ley i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:5px;vertical-align:middle}
+.mu-empty{font-size:14px;color:#777;padding:12px 2px}
+.pl-del{border:none;background:#FDECEA;border-radius:8px;padding:6px 9px;font-size:15px;cursor:pointer}
+.pl-dup{font-size:10px;background:#F39C12;color:#fff;padding:2px 6px;border-radius:8px;font-family:Georgia,serif}
+.pl-aviso{font-size:13px;font-weight:700;color:#9A6400;background:#FEF5E7;border-radius:8px;padding:8px 10px;margin-bottom:8px;font-family:Georgia,serif}
+.fx-sum{font-size:13px;font-weight:700;color:#444;cursor:pointer}
+.fx-blk{margin-top:12px;border-top:1px solid var(--cd);padding-top:12px}
+.fx-h{font-size:15px;font-weight:700;color:var(--v);margin-bottom:8px}
+.fx-tab{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.fx-tab th{text-align:left;font-size:11px;color:#666;border-bottom:2px solid var(--cd);padding:5px 4px}
+.fx-tab td{padding:6px 4px;border-bottom:1px solid var(--cd);vertical-align:top}
+.fx-tot td{font-weight:700;border-top:2px solid var(--v)}
+.fx-n{font-size:11px;color:#777;font-style:italic}
+.fx-x{border:none;background:#FDECEA;border-radius:6px;padding:4px 7px;cursor:pointer}
+.fx-res{font-size:14px;margin-top:8px;color:#333;line-height:1.5}
 .pluv-row{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--cd);font-family:var(--mono);font-size:11px}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(192,57,43,.25)}50%{box-shadow:0 0 0 7px rgba(192,57,43,.08)}}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
@@ -458,7 +507,8 @@ button:active{transform:scale(.97)}
   <div id="p-lab" class="panel" style="padding:10px 13px 90px">
     <!-- Sub-tabs -->
     <div style="display:flex;gap:5px;overflow-x:auto;margin-bottom:12px;padding-bottom:2px;scrollbar-width:none">
-      <button class="fchip act" id="lab-tab-savia" onclick="setLabTab('savia')">🌿 Savia</button>
+      <button class="fchip act" id="lab-tab-muestreo" onclick="setLabTab('muestreo')">🍇 Muestreo</button>
+      <button class="fchip" id="lab-tab-savia" onclick="setLabTab('savia')">🌿 Savia</button>
       <button class="fchip" id="lab-tab-suelo" onclick="setLabTab('suelo')">🌱 Suelo</button>
       <button class="fchip" id="lab-tab-agua" onclick="setLabTab('agua')">💧 Agua</button>
       <button class="fchip" id="lab-tab-micro" onclick="setLabTab('micro')">🔬 Micro</button>
@@ -680,7 +730,7 @@ async function loadSupa(){
       sbSelect('tareas','select=id,timestamp,parcela_id,tarea,detalle,usuario,usuario_color&order=timestamp.desc&limit=100'),
       sbSelect('fichas',''),
       sbSelect('fenologia','order=timestamp.desc&limit=500'),
-      sbSelect('pluvio','order=fecha.desc&limit=200'),
+      sbSelect('pluvio','order=fecha.desc,id.desc&limit=300'),
       sbSelect('gcal_pending','order=fecha.desc&limit=200'),
       sbSelect('notas_anuales','order=timestamp.desc'),
       sbSelect('notas_generales','order=timestamp.desc'),
@@ -700,6 +750,9 @@ async function loadSupa(){
       if(!campanias[r.parcela_id])campanias[r.parcela_id]={};
       campanias[r.parcela_id][r.year]=r;
     });
+    try{muestreos=await sbSelect('muestreos','order=fecha.desc,timestamp.desc&limit=500');}catch(e){}
+    try{cosechas=await sbSelect('cosechas','order=fecha.desc&limit=1000');}catch(e){}
+    if(curTab==='lab')renderLab();
     await flushPend();
     renderHist();renderFichas();renderPluvHist();
     if(mapInst)renderMapMarks();
@@ -853,13 +906,19 @@ async function savePluvio(){
   pluvioLog.unshift(r);renderPluvHist();
   document.getElementById('pluv-mm').value='';
   await dbsave('pluvio',r);
+  await pluvRecargar();
 }
 function renderPluvHist(){
-  if(!pluvioLog.length){document.getElementById('pluv-hist').innerHTML='';return;}
+  const el=document.getElementById('pluv-hist');if(!el)return;
+  if(!pluvioLog.length){el.innerHTML='';return;}
+  const cnt={};pluvioLog.forEach(p=>{const k=p.fecha+'|'+p.mm;cnt[k]=(cnt[k]||0)+1;});
+  const nd=Object.values(cnt).filter(n=>n>1).length;
   let h='<div class="card"><div class="sl" style="margin-bottom:8px">Lecturas pluviómetro</div>';
-  h+=pluvioLog.slice(0,20).map(p=>'<div class="pluv-row"><span>'+p.fecha+'</span><span style="color:#3498DB;font-weight:600">'+p.mm+' mm</span><span style="color:var(--tl);font-size:9px">'+(p.usuario||'')+'</span></div>').join('');
+  if(nd)h+='<div class="pl-aviso">⚠️ Hay '+nd+' lectura'+(nd>1?'s':'')+' repetida'+(nd>1?'s':'')+'. Borra la que sobre con la papelera.</div>';
+  h+=pluvioLog.slice(0,60).map(p=>{const dup=cnt[p.fecha+'|'+p.mm]>1;return '<div class="pluv-row" style="align-items:center'+(dup?';background:#FEF5E7':'')+'"><span style="font-weight:700">'+muFmtF(p.fecha)+(dup?' <span class="pl-dup">repetida</span>':'')+'</span><span style="color:#2471A3;font-weight:700">'+p.mm+' mm</span><span style="color:var(--tl);font-size:10px">'+(p.usuario||'')+'</span>'+
+    (p.id?'<button class="pl-del" onclick="delPluvio('+p.id+')">🗑</button>':'<span style="width:34px"></span>')+'</div>';}).join('');
   h+='</div>';
-  document.getElementById('pluv-hist').innerHTML=h;
+  el.innerHTML=h;
 }
 
 // ── HISTORIAL ──
@@ -1156,6 +1215,27 @@ function renderFichas(){
     const f=fichas[p.id]||{};
     const camp=campanias[p.id]?.[yr]||{};
     const notasP=notasAnuales.filter(n=>n.parcela_id===p.id&&n.year===yr);
+    const notasHTML=''+
+      '<div style="margin-top:12px;border-top:1px solid var(--cd);padding-top:12px">'+
+      '<div class="sl" style="margin-bottom:8px">📓 Notas '+yr+' · '+p.nombre+'</div>'+
+      '<div style="display:flex;gap:6px;margin-bottom:8px">'+
+        '<textarea id="na-'+p.id+'" rows="2" placeholder="Helada, plagas, sequía..." style="flex:1;font-size:12px;resize:none;padding:7px 9px;border-radius:8px;border:1.5px solid var(--cd)"></textarea>'+
+        '<button onclick="saveNA(\''+p.id+'\')" style="padding:8px 12px;border-radius:8px;border:none;background:var(--v);color:#fff;font-size:18px;cursor:pointer;align-self:flex-end">+</button>'+
+      '</div>'+
+      (notasP.length?notasP.map(n=>{const nid=n.id||n.ts;return '<div class="nota-item" style="border-left:3px solid '+p.color+'">'+
+        (editNAId===nid?'<textarea id="nae-'+nid+'" rows="2" style="width:100%;font-size:12px;resize:none;padding:6px;border-radius:6px;border:1.5px solid var(--cd)">'+n.nota+'</textarea>'+
+          '<div style="display:flex;gap:5px;margin-top:5px">'+
+          '<button onclick="saveNAEdit('+nid+')" style="flex:1;padding:5px;border-radius:6px;border:none;background:var(--v);color:#fff;font-size:11px;cursor:pointer">💾</button>'+
+          '<button onclick="editNAId=null;renderFichas()" style="flex:1;padding:5px;border-radius:6px;border:1.5px solid var(--cd);background:#fff;font-size:11px;cursor:pointer">✕</button>'+
+          '</div>'
+        :'<div style="font-size:12px;font-style:italic">'+n.nota+'</div>'+
+          '<div style="font-size:9px;color:var(--tl);font-family:var(--mono);margin-top:3px">'+fmtDate(n.timestamp)+'</div>'+
+          '<div class="nota-actions">'+
+          '<button class="nota-btn" style="border:1.5px solid var(--cd);background:#fff" onclick="editNAId='+nid+';renderFichas()">✏️</button>'+
+          '<button class="nota-btn" style="border:none;background:#FEF0F0;color:#C0392B" onclick="delNA('+nid+')">🗑</button>'+
+          '</div>')+'</div>';}).join(''):'<div style="font-size:11px;color:#ccc;font-family:var(--mono)">Sin notas este año</div>')+
+      '</div>';
+    if(p.id==='az'||p.id==='ol')return fichaEspecial(p,yr,notasHTML);
     return '<div class="ficha">'+
       '<div class="fhdr"><div class="fdot" style="background:'+p.color+'"></div><div class="ftitle">'+p.nombre+'</div></div>'+
       '<details><summary style="font-size:10px;font-family:var(--mono);color:var(--tl);cursor:pointer;text-transform:uppercase;letter-spacing:1px">🌿 Datos fijos</summary>'+
@@ -1206,25 +1286,7 @@ function renderFichas(){
         '<div class="ff full"><label>Notas marras</label><input id="mr-'+p.id+'-notas" value="'+esc(f.marras_notas||'')+'" placeholder="Hilera 3 cepas 5-7, zona pinos..."></div>'+
       '</div>'+
       '<button class="fsave" style="background:#7F8C8D" onclick="saveMarras(\''+p.id+'\')">💾 Guardar marras</button></div>'+
-      // Notas anuales
-      '<div style="margin-top:12px;border-top:1px solid var(--cd);padding-top:12px">'+
-      '<div class="sl" style="margin-bottom:8px">📓 Notas '+yr+' · '+p.nombre+'</div>'+
-      '<div style="display:flex;gap:6px;margin-bottom:8px">'+
-        '<textarea id="na-'+p.id+'" rows="2" placeholder="Helada, plagas, sequía..." style="flex:1;font-size:12px;resize:none;padding:7px 9px;border-radius:8px;border:1.5px solid var(--cd)"></textarea>'+
-        '<button onclick="saveNA(\''+p.id+'\')" style="padding:8px 12px;border-radius:8px;border:none;background:var(--v);color:#fff;font-size:18px;cursor:pointer;align-self:flex-end">+</button>'+
-      '</div>'+
-      (notasP.length?notasP.map(n=>{const nid=n.id||n.ts;return '<div class="nota-item" style="border-left:3px solid '+p.color+'">'+
-        (editNAId===nid?'<textarea id="nae-'+nid+'" rows="2" style="width:100%;font-size:12px;resize:none;padding:6px;border-radius:6px;border:1.5px solid var(--cd)">'+n.nota+'</textarea>'+
-          '<div style="display:flex;gap:5px;margin-top:5px">'+
-          '<button onclick="saveNAEdit('+nid+')" style="flex:1;padding:5px;border-radius:6px;border:none;background:var(--v);color:#fff;font-size:11px;cursor:pointer">💾</button>'+
-          '<button onclick="editNAId=null;renderFichas()" style="flex:1;padding:5px;border-radius:6px;border:1.5px solid var(--cd);background:#fff;font-size:11px;cursor:pointer">✕</button>'+
-          '</div>'
-        :'<div style="font-size:12px;font-style:italic">'+n.nota+'</div>'+
-          '<div style="font-size:9px;color:var(--tl);font-family:var(--mono);margin-top:3px">'+fmtDate(n.timestamp)+'</div>'+
-          '<div class="nota-actions">'+
-          '<button class="nota-btn" style="border:1.5px solid var(--cd);background:#fff" onclick="editNAId='+nid+';renderFichas()">✏️</button>'+
-          '<button class="nota-btn" style="border:none;background:#FEF0F0;color:#C0392B" onclick="delNA('+nid+')">🗑</button>'+
-          '</div>')+'</div>';}).join(''):'<div style="font-size:11px;color:#ccc;font-family:var(--mono)">Sin notas este año</div>')+
+      notasHTML+
       '</div></div>';
   }).join('');
   document.getElementById('fichas-wrap').innerHTML=html;
@@ -1477,12 +1539,396 @@ async function borrarTarea(fecha,idx,tipo){
 }
 
 
+
+// ══════════════ MUESTREOS (dentro del Lab) ══════════════
+let muestreos=[],cosechas=[];
+let muAbierto=null,muParcVer='todas',muParam='brix';
+const MU_PARCELAS=()=>PARCELAS.filter(p=>p.id!=='az'&&p.id!=='ol');
+const MU_ZONAS=['Toda la parcela','Cabecera','Centro','Pie','Bordes','Cepas marcadas'];
+const MU_CHIPS={
+  cata_hollejo:['Verde','Herbáceo','Duro','Fino','Se rompe fácil','Afrutado','Maduro','Pasificado','Tinta los dedos'],
+  cata_pulpa:['Ácida','Verde','Equilibrada','Dulce','Jugosa','Se separa del hollejo'],
+  cata_pepita:['Verde','Verde-marrón','Marrón','Tostada','Crujiente','Amarga'],
+  mosto_color:['Verde pálido','Amarillo','Dorado','Rosado','Rojo','Violáceo','Turbio'],
+  mosto_aroma:['Herbáceo','Verde','Fruta fresca','Fruta madura','Floral','Cítrico','Pasificado','Neutro'],
+  mosto_sabor:['Muy verde','Ácido','Equilibrado','Dulce','Astringente','Amargo','Plano']
+};
+const MU_PARAMS=[
+  {id:'brix',label:'Azúcar',ud:'°Brix',color:'#C8A85A'},
+  {id:'baume',label:'Baumé',ud:'°Bé',color:'#B9770E'},
+  {id:'acidez',label:'Acidez total',ud:'g/L',color:'#27AE60'},
+  {id:'ph',label:'pH',ud:'',color:'#2E86C1'},
+  {id:'peso100',label:'Peso 100 bayas',ud:'g',color:'#8E44AD'},
+];
+
+function muNum(v){const n=parseFloat(String(v??'').replace(',','.'));return isNaN(n)?null:n;}
+function muFmtF(f){if(!f)return '';const[y,m,d]=f.split('-');return d+'/'+m+'/'+y;}
+function enParcela(lat,lng){
+  for(const[k,v]of Object.entries(POLYS)){
+    const pl=v.poly;let inside=false;
+    for(let i=0,j=pl.length-1;i<pl.length;j=i++){
+      const yi=pl[i][0],xi=pl[i][1],yj=pl[j][0],xj=pl[j][1];
+      if(((yi>lat)!==(yj>lat))&&(lng<(xj-xi)*(lat-yi)/(yj-yi)+xi))inside=!inside;
+    }
+    if(inside)return k;
+  }
+  return null;
+}
+function posAhora(){
+  return new Promise(res=>{
+    if(!navigator.geolocation)return res(gps);
+    navigator.geolocation.getCurrentPosition(p=>res({lat:p.coords.latitude,lng:p.coords.longitude,acc:Math.round(p.coords.accuracy)}),()=>res(gps),{enableHighAccuracy:true,timeout:12000,maximumAge:10000});
+  });
+}
+function muEnCurso(){try{return JSON.parse(localStorage.getItem('tf_mu_curso')||'null');}catch(e){return null;}}
+function muSetCurso(x){try{x?localStorage.setItem('tf_mu_curso',JSON.stringify(x)):localStorage.removeItem('tf_mu_curso');}catch(e){}}
+
+async function muEmpezar(){
+  const btn=document.getElementById('mu-start');if(btn){btn.disabled=true;btn.textContent='📍 Buscando GPS...';}
+  const p=await posAhora();
+  let pid=document.getElementById('mu-parc')?.value||'';
+  const det=p?enParcela(p.lat,p.lng):null;
+  if(det&&PMAP[det]&&det!=='az'&&det!=='ol'&&!pid)pid=det;
+  const zona=document.getElementById('mu-zona')?.value||'';
+  const hil=document.getElementById('mu-hil')?.value||'';
+  muSetCurso({inicio:new Date().toISOString(),parcela_id:pid,zona:[zona,hil].filter(Boolean).join(' · '),lat_ini:p?.lat??null,lng_ini:p?.lng??null,acc_ini:p?.acc??null});
+  renderLab();
+}
+async function muTerminar(guardarSinFin){
+  const c=muEnCurso();if(!c)return;
+  const btn=document.getElementById('mu-stop');if(btn){btn.disabled=true;btn.textContent='📍 Guardando...';}
+  const p=guardarSinFin?null:await posAhora();
+  const pid=document.getElementById('mu-parc-c')?.value||c.parcela_id||'';
+  const zona=document.getElementById('mu-zona-c')?.value??c.zona;
+  const r={fecha:c.inicio.slice(0,10),parcela_id:pid,variedad:PMAP[pid]?.nombre||'',zona,
+    lat_ini:c.lat_ini,lng_ini:c.lng_ini,lat_fin:p?.lat??null,lng_fin:p?.lng??null,usuario:user,
+    notas:document.getElementById('mu-nota-c')?.value||''};
+  muSetCurso(null);
+  muestreos.unshift({...r,timestamp:new Date().toISOString()});
+  renderLab();
+  await dbsave('muestreos',r);
+  await muRecargar();
+}
+function muCancelar(){if(confirm('¿Cancelar esta toma sin guardarla?')){muSetCurso(null);renderLab();}}
+async function muRecargar(){
+  try{muestreos=await sbSelect('muestreos','order=fecha.desc,timestamp.desc&limit=500');}catch(e){}
+  if(curTab==='lab'&&labTab==='muestreo')renderLab();
+}
+
+function muChip(campo,val){
+  const inp=document.getElementById('mr-'+campo);if(!inp)return;
+  let arr=inp.value.split(',').map(s=>s.trim()).filter(Boolean);
+  const i=arr.findIndex(a=>a.toLowerCase()===val.toLowerCase());
+  if(i>=0)arr.splice(i,1);else arr.push(val);
+  inp.value=arr.join(', ');
+  document.querySelectorAll('[data-mc="'+campo+'"]').forEach(b=>b.classList.toggle('on',arr.some(a=>a.toLowerCase()===b.dataset.v.toLowerCase())));
+}
+function muCalc(src){
+  const bx=document.getElementById('mr-brix'),be=document.getElementById('mr-baume'),gr=document.getElementById('mr-grado_prob');
+  if(src==='brix'){const v=muNum(bx.value);if(v!==null){be.value=(v/1.8).toFixed(1);gr.value=(v*0.6-1).toFixed(1);}}
+  if(src==='baume'){const v=muNum(be.value);if(v!==null){bx.value=(v*1.8).toFixed(1);gr.value=(v*1.8*0.6-1).toFixed(1);}}
+}
+async function muGuardarRes(id){
+  const g=k=>document.getElementById('mr-'+k)?.value??'';
+  const d={fecha_resultados:g('fecha_resultados')||null,ph:muNum(g('ph')),acidez:muNum(g('acidez')),acidez_ud:g('acidez_ud')||'sulfúrico',
+    brix:muNum(g('brix')),baume:muNum(g('baume')),grado_prob:muNum(g('grado_prob')),peso100:muNum(g('peso100'))};
+  ['cata_hollejo','cata_pulpa','cata_pepita','mosto_color','mosto_aroma','mosto_sabor','notas','zona'].forEach(k=>d[k]=g(k));
+  const m=muestreos.find(x=>x.id===id);if(m)Object.assign(m,d);
+  muAbierto=null;renderLab();
+  try{await sbUpdate('muestreos',id,d);syncOK('✓ Resultados guardados');setTimeout(hideSync,1500);}
+  catch(e){syncWarn('⚠️ No se pudo guardar: '+e.message);setTimeout(hideSync,4000);}
+}
+async function muBorrar(id){
+  if(!confirm('¿Borrar este muestreo y sus resultados?'))return;
+  muestreos=muestreos.filter(x=>x.id!==id);renderLab();
+  await dbdel('muestreos',id);
+}
+function muTieneRes(m){return [m.ph,m.acidez,m.brix,m.baume,m.peso100].some(v=>v!==null&&v!==undefined&&v!=='')||m.mosto_sabor||m.cata_hollejo;}
+
+// Tendencia del peso de 100 bayas
+function muTendPeso(pid,m){
+  const serie=muestreos.filter(x=>x.parcela_id===pid&&muNum(x.peso100)!==null&&x.fecha&&x.fecha.slice(0,4)===m.fecha.slice(0,4)).sort((a,b)=>a.fecha.localeCompare(b.fecha));
+  const i=serie.findIndex(x=>x===m);if(i<1)return '';
+  const a=muNum(serie[i-1].peso100),b=muNum(m.peso100),pct=(b-a)/a*100;
+  if(pct>2)return '<span class="mu-tag" style="background:#E8F6EC;color:#1E7A3C">⬆ Peso sube '+pct.toFixed(1)+'%</span>';
+  if(pct<-2)return '<span class="mu-tag" style="background:#FDECEA;color:#B03A2E">⬇ Peso baja '+Math.abs(pct).toFixed(1)+'% · posible sobremaduración</span>';
+  return '<span class="mu-tag" style="background:#FEF5E7;color:#9A6400">➡ Peso estancado</span>';
+}
+
+function muChipsHTML(campo,val){
+  const arr=(val||'').split(',').map(s=>s.trim().toLowerCase());
+  return '<div class="mu-chips">'+MU_CHIPS[campo].map(c=>'<button type="button" class="mu-chip'+(arr.includes(c.toLowerCase())?' on':'')+'" data-mc="'+campo+'" data-v="'+esc(c)+'" onclick="muChip(\''+campo+'\',\''+c.replace(/'/g,"\\'")+'\')">'+c+'</button>').join('')+'</div>'+
+    '<div class="mu-row"><input type="text" id="mr-'+campo+'" value="'+esc(val||'')+'" placeholder="Escribe o dicta..."><button type="button" class="mu-mic" onclick="muDictar(\'mr-'+campo+'\',this)">🎙</button></div>';
+}
+let muRec=null;
+function muDictar(inputId,btn){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){alert('Usa Chrome para dictar');return;}
+  if(muRec){muRec.stop();return;}
+  muRec=new SR();muRec.lang='es-ES';muRec.interimResults=false;
+  muRec.onstart=()=>{btn.textContent='⏹';btn.classList.add('rec');};
+  muRec.onresult=e=>{const tx=Array.from(e.results).map(r=>r[0].transcript).join(' ');const el=document.getElementById(inputId);if(el)el.value=el.value?el.value+(el.tagName==='INPUT'?', ':' ')+tx:tx;};
+  muRec.onend=()=>{btn.textContent='🎙';btn.classList.remove('rec');muRec=null;};
+  muRec.onerror=()=>{btn.textContent='🎙';btn.classList.remove('rec');muRec=null;};
+  muRec.start();
+}
+
+function muFormRes(m){
+  const n=v=>v===null||v===undefined?'':v;
+  const opts=MU_ZONAS.map(z=>'<option'+(m.zona===z?' selected':'')+'>'+z+'</option>').join('');
+  return '<div class="mu-form">'+
+    '<div class="mu-h">🧪 Analítica</div>'+
+    '<div class="fgrid">'+
+      '<div class="mu-f"><label>Fecha resultados</label><input type="date" id="mr-fecha_resultados" value="'+(m.fecha_resultados||'')+'"></div>'+
+      '<div class="mu-f"><label>pH</label><input type="number" inputmode="decimal" step="0.01" id="mr-ph" value="'+n(m.ph)+'"></div>'+
+      '<div class="mu-f"><label>Acidez total (g/L)</label><input type="number" inputmode="decimal" step="0.01" id="mr-acidez" value="'+n(m.acidez)+'"></div>'+
+      '<div class="mu-f"><label>Expresada en</label><select id="mr-acidez_ud"><option value="sulfúrico"'+(m.acidez_ud!=='tartárico'?' selected':'')+'>Sulfúrico</option><option value="tartárico"'+(m.acidez_ud==='tartárico'?' selected':'')+'>Tartárico</option></select></div>'+
+      '<div class="mu-f"><label>Azúcar (°Brix)</label><input type="number" inputmode="decimal" step="0.1" id="mr-brix" value="'+n(m.brix)+'" oninput="muCalc(\'brix\')"></div>'+
+      '<div class="mu-f"><label>Baumé (°Bé)</label><input type="number" inputmode="decimal" step="0.1" id="mr-baume" value="'+n(m.baume)+'" oninput="muCalc(\'baume\')"></div>'+
+      '<div class="mu-f"><label>Grado probable (% vol)</label><input type="number" inputmode="decimal" step="0.1" id="mr-grado_prob" value="'+n(m.grado_prob)+'"></div>'+
+      '<div class="mu-f"><label>Peso 100 bayas (g)</label><input type="number" inputmode="decimal" step="0.1" id="mr-peso100" value="'+n(m.peso100)+'"></div>'+
+    '</div>'+
+    '<div class="mu-hint">Rellenas el Brix o el Baumé y el otro se calcula solo, igual que el grado probable. Puedes corregirlos a mano.</div>'+
+    '<div class="mu-h">🍇 Cata de la uva</div>'+
+    '<div class="mu-f"><label>Hollejo</label>'+muChipsHTML('cata_hollejo',m.cata_hollejo)+'</div>'+
+    '<div class="mu-f"><label>Pulpa</label>'+muChipsHTML('cata_pulpa',m.cata_pulpa)+'</div>'+
+    '<div class="mu-f"><label>Pepita</label>'+muChipsHTML('cata_pepita',m.cata_pepita)+'</div>'+
+    '<div class="mu-h">🥂 Cata del mosto</div>'+
+    '<div class="mu-f"><label>Color</label>'+muChipsHTML('mosto_color',m.mosto_color)+'</div>'+
+    '<div class="mu-f"><label>Aroma</label>'+muChipsHTML('mosto_aroma',m.mosto_aroma)+'</div>'+
+    '<div class="mu-f"><label>Sabor</label>'+muChipsHTML('mosto_sabor',m.mosto_sabor)+'</div>'+
+    '<div class="mu-h">📝 Zona y notas</div>'+
+    '<div class="mu-f"><label>Zona</label><input type="text" id="mr-zona" value="'+esc(m.zona||'')+'" list="mu-zonas-l"><datalist id="mu-zonas-l">'+opts+'</datalist></div>'+
+    '<div class="mu-f"><label>Notas</label><div class="mu-row"><textarea id="mr-notas" rows="2">'+(m.notas||'')+'</textarea><button type="button" class="mu-mic" onclick="muDictar(\'mr-notas\',this)">🎙</button></div></div>'+
+    '<div style="display:flex;gap:8px;margin-top:12px">'+
+      '<button class="mu-btn" style="flex:2" onclick="muGuardarRes('+m.id+')">💾 Guardar resultados</button>'+
+      '<button class="mu-btn mu-btn2" style="flex:1" onclick="muAbierto=null;renderLab()">Cerrar</button>'+
+    '</div>'+
+    '<button class="mu-del" onclick="muBorrar('+m.id+')">🗑 Borrar muestreo</button>'+
+  '</div>';
+}
+
+function muCard(m){
+  const p=PMAP[m.parcela_id]||{nombre:m.variedad||'Sin parcela',color:'#999'};
+  const res=muTieneRes(m);
+  const val=(v,ud)=>v!==null&&v!==undefined&&v!==''?'<b>'+v+'</b>'+(ud?' '+ud:''):'—';
+  let h='<div class="mu-card" style="border-left:5px solid '+p.color+'">'+
+    '<div class="mu-top"><div><div class="mu-tit">'+p.nombre+'</div>'+
+    '<div class="mu-sub">'+muFmtF(m.fecha)+(m.zona?' · '+esc(m.zona):'')+(m.usuario?' · '+m.usuario:'')+'</div></div>'+
+    (m.lat_ini?'<a class="mu-map" target="_blank" href="https://www.google.com/maps?q='+m.lat_ini+','+m.lng_ini+'">📍</a>':'')+'</div>';
+  if(!res)h+='<div class="mu-pend">⏳ Pendiente de resultados</div>';
+  else{
+    h+='<div class="mu-vals">'+
+      '<div><span>Azúcar</span>'+val(m.brix,'°Bx')+(m.baume?' · '+m.baume+' °Bé':'')+'</div>'+
+      '<div><span>Acidez</span>'+val(m.acidez,'g/L')+(m.acidez!==null&&m.acidez!==undefined?' <small>'+(m.acidez_ud==='tartárico'?'tart.':'sulf.')+'</small>':'')+'</div>'+
+      '<div><span>pH</span>'+val(m.ph)+'</div>'+
+      '<div><span>Grado prob.</span>'+val(m.grado_prob,'%')+'</div>'+
+      '<div><span>100 bayas</span>'+val(m.peso100,'g')+'</div>'+
+    '</div>'+(muNum(m.peso100)!==null?muTendPeso(m.parcela_id,m):'');
+    const cata=[['Hollejo',m.cata_hollejo],['Pulpa',m.cata_pulpa],['Pepita',m.cata_pepita],['Color',m.mosto_color],['Aroma',m.mosto_aroma],['Sabor',m.mosto_sabor]].filter(x=>x[1]);
+    if(cata.length)h+='<div class="mu-cata">'+cata.map(x=>'<div><span>'+x[0]+'</span> '+esc(x[1])+'</div>').join('')+'</div>';
+  }
+  if(m.notas&&muAbierto!==m.id)h+='<div class="mu-nota">'+m.notas+'</div>';
+  if(muAbierto===m.id)h+=muFormRes(m);
+  else if(m.id)h+='<button class="mu-btn'+(res?' mu-btn2':'')+'" onclick="muAbierto='+m.id+';renderLab()">'+(res?'✏️ Editar resultados':'➕ Añadir resultados')+'</button>';
+  return h+'</div>';
+}
+
+// Gráfica de evolución: cada año es una línea, eje X = fecha del año
+function muGrafica(){
+  const par=MU_PARAMS.find(x=>x.id===muParam);
+  const data=muestreos.filter(m=>m.fecha&&muNum(m[muParam])!==null&&(muParcVer==='todas'||m.parcela_id===muParcVer));
+  if(data.length<1)return '<div class="mu-empty">Aún no hay datos de '+par.label.toLowerCase()+' para dibujar la evolución.</div>';
+  const doy=f=>{const d=new Date(f+'T12:00:00');return (d-new Date(d.getFullYear(),0,1))/864e5;};
+  const grupos={};
+  data.forEach(m=>{const k=(muParcVer==='todas'?m.parcela_id+'|':'')+m.fecha.slice(0,4);(grupos[k]=grupos[k]||[]).push(m);});
+  const xs=data.map(m=>doy(m.fecha)),ys=data.map(m=>muNum(m[muParam]));
+  let x0=Math.min(...xs)-3,x1=Math.max(...xs)+3;if(x1-x0<20){x0-=10;x1+=10;}
+  let y0=Math.min(...ys),y1=Math.max(...ys);const pad=(y1-y0)*0.15||1;y0-=pad;y1+=pad;
+  const W=340,H=210,L=40,R=10,T=12,B=30;
+  const sx=x=>L+(x-x0)/(x1-x0)*(W-L-R),sy=y=>T+(1-(y-y0)/(y1-y0))*(H-T-B);
+  const yrCol=['#1C2B1D','#C8A85A','#2E86C1','#C0392B','#8E44AD','#16A085'];
+  const años=[...new Set(data.map(m=>m.fecha.slice(0,4)))].sort();
+  let s='<svg viewBox="0 0 '+W+' '+H+'" class="mu-svg">';
+  for(let i=0;i<=4;i++){const v=y0+(y1-y0)*i/4,y=sy(v);s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'" stroke="#E0D8CC"/><text x="'+(L-5)+'" y="'+(y+4)+'" text-anchor="end" font-size="11" font-weight="700" fill="#555">'+(muParam==='ph'?v.toFixed(2):v.toFixed(1))+'</text>';}
+  const meses=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  for(let mth=0;mth<12;mth++){const d=(new Date(2026,mth,1)-new Date(2026,0,1))/864e5;if(d>=x0&&d<=x1)s+='<line x1="'+sx(d)+'" x2="'+sx(d)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="#E0D8CC" stroke-dasharray="3 3"/><text x="'+(sx(d)+3)+'" y="'+(H-B+16)+'" font-size="11" font-weight="700" fill="#555">'+meses[mth]+'</text>';
+    for(const dd of [15]){const d2=d+dd-1;if(d2>=x0&&d2<=x1)s+='<text x="'+sx(d2)+'" y="'+(H-B+16)+'" font-size="10" fill="#999" text-anchor="middle">15</text>';}}
+  const leyenda=[];
+  Object.entries(grupos).forEach(([k,arr])=>{
+    arr.sort((a,b)=>a.fecha.localeCompare(b.fecha));
+    const[pid,yr]=muParcVer==='todas'?k.split('|'):[muParcVer,k];
+    const col=muParcVer==='todas'?(PMAP[pid]?.color||'#666'):yrCol[años.indexOf(yr)%yrCol.length];
+    const dash=muParcVer==='todas'&&años.length>1&&yr!==años[años.length-1]?' stroke-dasharray="5 4"':'';
+    s+='<polyline fill="none" stroke="'+col+'" stroke-width="2.5"'+dash+' points="'+arr.map(m=>sx(doy(m.fecha))+','+sy(muNum(m[muParam]))).join(' ')+'"/>';
+    arr.forEach(m=>s+='<circle cx="'+sx(doy(m.fecha))+'" cy="'+sy(muNum(m[muParam]))+'" r="4" fill="'+col+'" stroke="#fff" stroke-width="1.5"><title>'+muFmtF(m.fecha)+': '+m[muParam]+'</title></circle>');
+    leyenda.push('<span><i style="background:'+col+'"></i>'+(muParcVer==='todas'?(PMAP[pid]?.chip||pid)+' '+yr:yr)+'</span>');
+  });
+  s+='</svg>';
+  return s+'<div class="mu-ley">'+leyenda.join('')+'</div>';
+}
+
+function renderMuestreo(){
+  const c=muEnCurso();
+  const pOpts=sel=>'<option value="">'+(sel===''?'Detectar por GPS':'Sin parcela')+'</option>'+MU_PARCELAS().map(p=>'<option value="'+p.id+'"'+(sel===p.id?' selected':'')+'>'+p.nombre+'</option>').join('');
+  let h='';
+  if(c){
+    const p=PMAP[c.parcela_id];
+    const t=new Date(c.inicio);
+    h+='<div class="mu-live">'+
+      '<div class="mu-live-t">🟢 Tomando muestras</div>'+
+      '<div class="mu-live-s">Desde las '+t.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})+(c.acc_ini?' · GPS ±'+c.acc_ini+' m':' · sin GPS')+'</div>'+
+      '<div class="mu-hint" style="color:#E8E2D2">Guarda el móvil y coge las muestras. Al acabar, pulsa Terminar y se apunta el punto final.</div>'+
+      '<div class="mu-f"><label style="color:#E8E2D2">Parcela</label><select id="mu-parc-c">'+pOpts(c.parcela_id||'-')+'</select></div>'+
+      '<div class="mu-f"><label style="color:#E8E2D2">Zona</label><input type="text" id="mu-zona-c" value="'+esc(c.zona||'')+'" list="mu-zonas-l2"><datalist id="mu-zonas-l2">'+MU_ZONAS.map(z=>'<option>'+z+'</option>').join('')+'</datalist></div>'+
+      '<div class="mu-f"><label style="color:#E8E2D2">Nota rápida</label><div class="mu-row"><input type="text" id="mu-nota-c" placeholder="Opcional"><button type="button" class="mu-mic" onclick="muDictar(\'mu-nota-c\',this)">🎙</button></div></div>'+
+      '<button id="mu-stop" class="mu-big" style="background:#C8A85A;color:#1C2B1D" onclick="muTerminar(false)">⏹ Terminar toma</button>'+
+      '<div style="display:flex;gap:8px;margin-top:8px"><button class="mu-btn mu-btn2" style="flex:1" onclick="muTerminar(true)">Guardar sin punto final</button><button class="mu-btn mu-btn2" style="flex:1" onclick="muCancelar()">Cancelar</button></div>'+
+    '</div>';
+  }else{
+    h+='<div class="mu-card">'+
+      '<div class="mu-tit" style="margin-bottom:4px">🍇 Nueva toma de muestras</div>'+
+      '<div class="mu-hint">Pulsa Empezar al llegar a la zona y Terminar al acabar. Entre medias no hace falta tocar el móvil. Los resultados los añades después.</div>'+
+      '<div class="fgrid">'+
+        '<div class="mu-f"><label>Parcela</label><select id="mu-parc">'+pOpts('')+'</select></div>'+
+        '<div class="mu-f"><label>Zona</label><select id="mu-zona">'+MU_ZONAS.map(z=>'<option>'+z+'</option>').join('')+'</select></div>'+
+        '<div class="mu-f full" style="grid-column:1/-1"><label>Hileras o cepas (opcional)</label><input type="text" id="mu-hil" placeholder="Hilera 5 a 12, cepas marcadas..."></div>'+
+      '</div>'+
+      '<button id="mu-start" class="mu-big" onclick="muEmpezar()">▶ Empezar toma</button>'+
+    '</div>';
+  }
+  // Evolución
+  const parcConDatos=[...new Set(muestreos.map(m=>m.parcela_id).filter(Boolean))];
+  h+='<div class="mu-card"><div class="mu-tit" style="margin-bottom:8px">📈 Evolución</div>'+
+    '<div class="mu-chips" style="margin-bottom:6px">'+MU_PARAMS.map(p=>'<button class="mu-chip'+(muParam===p.id?' on':'')+'" onclick="muParam=\''+p.id+'\';renderLab()">'+p.label+'</button>').join('')+'</div>'+
+    '<select onchange="muParcVer=this.value;renderLab()" style="margin-bottom:8px;font-weight:700"><option value="todas">Todas las parcelas</option>'+
+      MU_PARCELAS().filter(p=>parcConDatos.includes(p.id)).map(p=>'<option value="'+p.id+'"'+(muParcVer===p.id?' selected':'')+'>'+p.nombre+' (comparar años)</option>').join('')+'</select>'+
+    muGrafica()+'</div>';
+  // Lista
+  const lista=muestreos.filter(m=>muParcVer==='todas'||m.parcela_id===muParcVer);
+  h+='<div class="mu-tit" style="margin:14px 2px 8px">Muestreos ('+lista.length+')</div>';
+  h+=lista.length?lista.map(muCard).join(''):'<div class="mu-empty">Todavía no hay muestreos guardados.</div>';
+  return h;
+}
+
+// ══════════════ PLUVIÓMETRO: borrar entradas ══════════════
+async function delPluvio(id){
+  const p=pluvioLog.find(x=>x.id===id);
+  if(!confirm('¿Borrar la lectura del '+(p?muFmtF(p.fecha)+' ('+p.mm+' mm)':'')+'?'))return;
+  pluvioLog=pluvioLog.filter(x=>x.id!==id);renderPluvHist();
+  await dbdel('pluvio',id);
+}
+async function pluvRecargar(){try{const r=await sbSelect('pluvio','order=fecha.desc,id.desc&limit=300');pluvioLog=r;renderPluvHist();}catch(e){}}
+
+// ══════════════ FICHAS: AZAFRÁN Y OLIVOS ══════════════
+function fxNum(id){return muNum(document.getElementById(id)?.value);}
+async function saveFichaExtra(pid,campos){
+  const ex={...(fichas[pid]?.extra||{})};
+  campos.forEach(k=>ex[k]=document.getElementById('fx-'+pid+'-'+k)?.value||'');
+  const r={parcela_id:pid,extra:ex,variedad:ex.variedad||fichas[pid]?.variedad||PMAP[pid].nombre,anio:ex.anio||'',ha:muNum(ex.ha),notas:ex.notas||''};
+  fichas[pid]={...fichas[pid]||{},...r};
+  await dbupsert('fichas',r,'parcela_id');
+}
+async function saveCosecha(pid){
+  const fecha=document.getElementById('co-'+pid+'-fecha')?.value;
+  if(!fecha){alert('Pon la fecha');return;}
+  const r={parcela_id:pid,fecha,kg:fxNum('co-'+pid+'-kg'),fresco_g:fxNum('co-'+pid+'-fresco'),seco_g:fxNum('co-'+pid+'-seco'),notas:document.getElementById('co-'+pid+'-notas')?.value||'',usuario:user};
+  cosechas.unshift(r);renderFichas();
+  await dbsave('cosechas',r);
+  try{cosechas=await sbSelect('cosechas','order=fecha.desc&limit=1000');}catch(e){}
+  renderFichas();
+}
+async function delCosecha(id){
+  if(!confirm('¿Borrar este día de recolección?'))return;
+  cosechas=cosechas.filter(c=>c.id!==id);renderFichas();
+  await dbdel('cosechas',id);
+}
+async function saveCampOl(pid){
+  const g=k=>document.getElementById('oc-'+pid+'-'+k)?.value||null;
+  const r={parcela_id:pid,year:campaniaActual,kg_total:muNum(g('kg')),fecha_vendimia:g('fecha'),notas_camp:g('notas')||'',
+    extra:{rendimiento:g('rend'),litros:g('litros'),almazara:g('almazara')}};
+  if(!campanias[pid])campanias[pid]={};campanias[pid][campaniaActual]={...campanias[pid][campaniaActual]||{},...r};
+  await dbupsert('campanias',r,'parcela_id,year');
+  renderFichas();
+}
+function fxIn(pid,k,label,val,type,ph,full){
+  return '<div class="ff'+(full?' full':'')+'"><label>'+label+'</label><input'+(type?' type="'+type+'" inputmode="decimal" step="any"':'')+' id="fx-'+pid+'-'+k+'" value="'+esc(val??'')+'" placeholder="'+(ph||'')+'"></div>';
+}
+function fichaEspecial(p,yr,notasHTML){
+  const f=fichas[p.id]||{};const ex=f.extra||{};
+  const esAz=p.id==='az';
+  const co=cosechas.filter(c=>c.parcela_id===p.id&&c.fecha&&(esAz?parseInt(c.fecha.slice(0,4))===yr:(c.fecha>=yr+'-09-01'&&c.fecha<(yr+1)+'-09-01'))).sort((a,b)=>a.fecha.localeCompare(b.fecha));
+  const sum=k=>co.reduce((s,c)=>s+(muNum(c[k])||0),0);
+  let h='<div class="ficha"><div class="fhdr"><div class="fdot" style="background:'+p.color+'"></div><div class="ftitle">'+p.nombre+'</div></div>';
+  // Datos fijos
+  const campos=esAz?['superficie','bulbos','anio','origen','riego','notas']:['variedad','arboles','marco','anio','ha','riego','notas'];
+  h+='<details><summary class="fx-sum">'+(esAz?'🌸':'🫒')+' Datos fijos</summary><div class="fgrid" style="margin-top:8px">'+
+    (esAz?
+      fxIn(p.id,'superficie','Superficie (m²)',ex.superficie,'number','2000')+fxIn(p.id,'bulbos','Bulbos plantados',ex.bulbos,'','kg o nº')+
+      fxIn(p.id,'anio','Año plantación',ex.anio)+fxIn(p.id,'origen','Origen bulbos',ex.origen)+
+      fxIn(p.id,'riego','Riego',ex.riego,'','Secano / goteo')+fxIn(p.id,'notas','Notas fijas',ex.notas,'','',true)
+    :
+      fxIn(p.id,'variedad','Variedades',ex.variedad,'','Picual, Arróniz')+fxIn(p.id,'arboles','Nº árboles',ex.arboles,'number')+
+      fxIn(p.id,'marco','Marco (m)',ex.marco,'','7 x 5')+fxIn(p.id,'anio','Año plantación',ex.anio,'','2026')+
+      fxIn(p.id,'ha','Superficie (ha)',ex.ha,'number')+fxIn(p.id,'riego','Riego',ex.riego,'','Secano / mitad regadío')+
+      fxIn(p.id,'notas','Notas fijas',ex.notas,'','',true))+
+    '</div><button class="fsave" onclick="saveFichaExtra(\''+p.id+'\','+JSON.stringify(campos).replace(/"/g,"'")+')">💾 Guardar datos fijos</button></details>';
+  // Recolección diaria
+  h+='<div class="fx-blk"><div class="fx-h">'+(esAz?'🌸 Recolección '+yr:'🫒 Recolección '+yr+'/'+(yr+1))+'</div>'+
+    '<div class="fgrid">'+
+      '<div class="ff"><label>Fecha</label><input type="date" id="co-'+p.id+'-fecha" value="'+new Date().toISOString().slice(0,10)+'"></div>'+
+      (esAz?
+        '<div class="ff"><label>Flor recogida (kg)</label><input type="number" inputmode="decimal" step="any" id="co-'+p.id+'-kg" placeholder="kg de rosa"></div>'+
+        '<div class="ff"><label>Estigmas frescos (g)</label><input type="number" inputmode="decimal" step="any" id="co-'+p.id+'-fresco" placeholder="g tras desbriznar"></div>'+
+        '<div class="ff"><label>Tras tostado (g)</label><input type="number" inputmode="decimal" step="any" id="co-'+p.id+'-seco" placeholder="g de azafrán seco"></div>'
+      :
+        '<div class="ff"><label>Aceituna (kg)</label><input type="number" inputmode="decimal" step="any" id="co-'+p.id+'-kg" placeholder="kg"></div>')+
+      '<div class="ff full"><label>Notas</label><input id="co-'+p.id+'-notas" placeholder="'+(esAz?'Quién recogió, tiempo, calidad de la flor...':'Variedad, zona, estado...')+'"></div>'+
+    '</div><button class="fsave" onclick="saveCosecha(\''+p.id+'\')">➕ Añadir día</button>';
+  if(co.length){
+    h+='<div style="overflow-x:auto"><table class="fx-tab"><thead><tr><th>Fecha</th><th>'+(esAz?'Flor kg':'Kg')+'</th>'+(esAz?'<th>Fresco g</th><th>Seco g</th>':'')+'<th></th></tr></thead><tbody>'+
+      co.map(c=>'<tr><td>'+muFmtF(c.fecha).slice(0,5)+(c.notas?'<div class="fx-n">'+esc(c.notas)+'</div>':'')+'</td><td>'+(c.kg??'—')+'</td>'+(esAz?'<td>'+(c.fresco_g??'—')+'</td><td><b>'+(c.seco_g??'—')+'</b></td>':'')+
+        '<td>'+(c.id?'<button class="fx-x" onclick="delCosecha('+c.id+')">🗑</button>':'')+'</td></tr>').join('')+
+      '<tr class="fx-tot"><td>Total</td><td>'+(+sum('kg').toFixed(2))+'</td>'+(esAz?'<td>'+(+sum('fresco_g').toFixed(1))+'</td><td>'+(+sum('seco_g').toFixed(1))+'</td>':'')+'<td></td></tr>'+
+      '</tbody></table></div>';
+    if(esAz){
+      const fr=sum('fresco_g'),se=sum('seco_g'),kg=sum('kg');
+      h+='<div class="fx-res">'+co.length+' días de recolección'+
+        (fr&&se?' · Merma en el tostado: <b>'+(100-se/fr*100).toFixed(0)+'%</b> (queda el '+(se/fr*100).toFixed(0)+'%)':'')+
+        (kg&&se?' · <b>'+(se/kg).toFixed(1)+' g</b> de azafrán seco por kg de flor':'')+'</div>';
+    }else{
+      h+='<div class="fx-res">'+co.length+' días · '+(+sum('kg').toFixed(0))+' kg de aceituna</div>';
+    }
+  }
+  h+='</div>';
+  // Olivos: resumen de campaña
+  if(!esAz){
+    const c=campanias[p.id]?.[yr]||{};const ce=c.extra||{};
+    h+='<div class="fx-blk"><div class="fx-h">📊 Campaña '+yr+'/'+(yr+1)+'</div><div class="fgrid">'+
+      '<div class="ff"><label>Aceituna total (kg)</label><input type="number" inputmode="decimal" id="oc-'+p.id+'-kg" value="'+(c.kg_total??'')+'"></div>'+
+      '<div class="ff"><label>Rendimiento graso (%)</label><input type="number" inputmode="decimal" step="any" id="oc-'+p.id+'-rend" value="'+(ce.rendimiento??'')+'"></div>'+
+      '<div class="ff"><label>Aceite (litros)</label><input type="number" inputmode="decimal" step="any" id="oc-'+p.id+'-litros" value="'+(ce.litros??'')+'"></div>'+
+      '<div class="ff"><label>Fin de recolección</label><input type="date" id="oc-'+p.id+'-fecha" value="'+(c.fecha_vendimia||'')+'"></div>'+
+      '<div class="ff full"><label>Almazara</label><input id="oc-'+p.id+'-almazara" value="'+esc(ce.almazara||'')+'"></div>'+
+      '<div class="ff full"><label>Notas campaña</label><input id="oc-'+p.id+'-notas" value="'+esc(c.notas_camp||'')+'"></div>'+
+      '</div><button class="fsave" onclick="saveCampOl(\''+p.id+'\')">💾 Guardar campaña '+yr+'</button>';
+    h+='</div>';
+    // Marras en árboles
+    h+='<div class="fx-blk"><div class="fx-h">🪦 Marras · árboles</div><div class="fgrid">'+
+      '<div class="ff"><label>Árboles plantados</label><input type="number" id="mr-'+p.id+'-total" value="'+(f.marras_total||'')+'"></div>'+
+      '<div class="ff"><label>Árboles perdidos</label><input type="number" id="mr-'+p.id+'-actuales" value="'+(f.marras_actuales||'')+'"></div>'+
+      '<div class="ff full"><label>Notas marras</label><input id="mr-'+p.id+'-notas" value="'+esc(f.marras_notas||'')+'" placeholder="Zona, causa, reposición..."></div>'+
+      '</div><button class="fsave" style="background:#7F8C8D" onclick="saveMarras(\''+p.id+'\')">💾 Guardar marras</button></div>';
+  }
+  return h+notasHTML+'</div>';
+}
+
 // ── LABORATORIO (datos analíticos) ──
-let labTab='savia';
+let labTab='muestreo';
 
 function setLabTab(t){
   labTab=t;
-  ['savia','suelo','agua','micro','tratos','contactos'].forEach(id=>{
+  ['muestreo','savia','suelo','agua','micro','tratos','contactos'].forEach(id=>{
     const btn=document.getElementById('lab-tab-'+id);
     if(btn)btn.classList.toggle('act',id===t);
   });
@@ -1593,7 +2039,8 @@ function saviaSt(val,param,etapa){
 
 function renderLab(){
   const el=document.getElementById('lab-content');if(!el)return;
-  if(labTab==='savia')el.innerHTML=renderSavia();
+  if(labTab==='muestreo')el.innerHTML=renderMuestreo();
+  else if(labTab==='savia')el.innerHTML=renderSavia();
   else if(labTab==='suelo')el.innerHTML=renderSuelo();
   else if(labTab==='agua')el.innerHTML=renderAgua();
   else if(labTab==='micro')el.innerHTML=renderMicro();
@@ -1810,7 +2257,7 @@ function goTab(name){
 
 // ── EXPORT ──
 function exportar(){
-  const d={observaciones:obs,tareas,fichas,fenologia:fenoLog,pluvio:pluvioLog,notas_anuales:notasAnuales,notas_generales:notasGenerales,campanias,exportado:new Date().toISOString()};
+  const d={observaciones:obs,tareas,fichas,fenologia:fenoLog,pluvio:pluvioLog,notas_anuales:notasAnuales,notas_generales:notasGenerales,campanias,muestreos,cosechas,exportado:new Date().toISOString()};
   const b=new Blob([JSON.stringify(d,null,2)],{type:'application/json'});
   const u=URL.createObjectURL(b);const a=document.createElement('a');a.href=u;
   a.download='campo-torres-filoso-'+new Date().toISOString().split('T')[0]+'.json';a.click();
