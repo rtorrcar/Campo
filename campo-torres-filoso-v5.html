@@ -213,6 +213,13 @@ textarea{resize:none}
 .fx-n{font-size:11px;color:#777;font-style:italic}
 .fx-x{border:none;background:#FDECEA;border-radius:6px;padding:4px 7px;cursor:pointer}
 .fx-res{font-size:14px;margin-top:8px;color:#333;line-height:1.5}
+.sg-box{background:#F4F1E8;border-radius:10px;padding:10px 12px;margin:6px 0 10px}
+.sg-h{font-size:14px;font-weight:700;color:var(--v);margin-bottom:6px;font-family:Georgia,serif}
+.sg-tag{display:inline-block;font-size:11px;background:#2E86C1;color:#fff;padding:2px 7px;border-radius:8px;margin-left:4px;vertical-align:middle}
+.sg-r{font-size:14px;padding:4px 0;border-top:1px solid #E0D8CC;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;font-family:Georgia,serif}
+.sg-r span{color:#444;font-weight:600}
+.sg-n{width:100%;font-size:12px;color:#9A6400;font-weight:700}
+.sg-m{font-size:12px;color:#666;margin-top:4px;font-family:Georgia,serif}
 .pluv-row{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--cd);font-family:var(--mono);font-size:11px}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(192,57,43,.25)}50%{box-shadow:0 0 0 7px rgba(192,57,43,.08)}}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
@@ -622,6 +629,25 @@ const PARCELAS=[
   {id:'az',nombre:'Azafrán',          chip:'Azafrán',  color:'#E6B800'},
   {id:'ol',nombre:'Olivos',           chip:'Olivos',   color:'#27AE60'},
 ];
+// ── SIGPAC (datos oficiales, vigentes a 15/12/2025) ──
+const SIGPAC={
+  tj:[{pol:59,par:46,rec:16,ha:2.5562,reg:100},{pol:59,par:46,rec:7,ha:2.6506,reg:100}],
+  tv:[{pol:59,par:17,rec:1,ha:2.0658,reg:0}],
+  ms:[{pol:59,par:15,rec:1,ha:0.6039,reg:0,nota:'Incidencia 12: contiene otros usos sin subdividir'}],
+  cs:[{pol:59,par:22,rec:1,ha:3.6590,reg:0}],
+  sv:[{pol:59,par:18,rec:3,ha:1.1093,reg:0}],
+  mr:[{pol:59,par:16,rec:1,ha:0.5409,reg:0}],
+  az:[{pol:59,par:18,rec:5,ha:0.8407,reg:0}],
+  ol:[{pol:59,par:46,rec:1,ha:7.1563,reg:0,nota:'En SIGPAC aún figura como viñedo'},{pol:59,par:46,rec:15,ha:2.7324,reg:100,nota:'En SIGPAC aún figura como viñedo'}],
+};
+const SIGPAC_MUNI='Albacete (02) · Villarrobledo (81)';
+function sigpacHa(pid){return +(SIGPAC[pid]||[]).reduce((s,r)=>s+r.ha,0).toFixed(4);}
+function sigpacHTML(pid){
+  const rs=SIGPAC[pid];if(!rs)return '';
+  return '<div class="sg-box"><div class="sg-h">📍 SIGPAC · '+sigpacHa(pid).toLocaleString('es-ES')+' ha <span class="sg-tag">Zona vulnerable nitratos</span></div>'+
+    rs.map(r=>'<div class="sg-r"><b>Pol. '+r.pol+' · Parc. '+r.par+' · Rec. '+r.rec+'</b><span>'+r.ha.toLocaleString('es-ES')+' ha · '+(r.reg?'regadío':'secano')+'</span>'+(r.nota?'<div class="sg-n">⚠️ '+r.nota+'</div>':'')+'</div>').join('')+
+    '<div class="sg-m">'+SIGPAC_MUNI+'</div></div>';
+}
 const PMAP=Object.fromEntries(PARCELAS.map(p=>[p.id,p]));
 
 const TIPOS=[
@@ -1238,6 +1264,7 @@ function renderFichas(){
     if(p.id==='az'||p.id==='ol')return fichaEspecial(p,yr,notasHTML);
     return '<div class="ficha">'+
       '<div class="fhdr"><div class="fdot" style="background:'+p.color+'"></div><div class="ftitle">'+p.nombre+'</div></div>'+
+      sigpacHTML(p.id)+
       '<details><summary style="font-size:10px;font-family:var(--mono);color:var(--tl);cursor:pointer;text-transform:uppercase;letter-spacing:1px">🌿 Datos fijos</summary>'+
       '<div class="fgrid" style="margin-top:8px">'+
         '<div class="ff"><label>Variedad</label><input id="f-'+p.id+'-var" value="'+esc(f.variedad||p.nombre)+'"></div>'+
@@ -1859,7 +1886,7 @@ function fichaEspecial(p,yr,notasHTML){
   const esAz=p.id==='az';
   const co=cosechas.filter(c=>c.parcela_id===p.id&&c.fecha&&(esAz?parseInt(c.fecha.slice(0,4))===yr:(c.fecha>=yr+'-09-01'&&c.fecha<(yr+1)+'-09-01'))).sort((a,b)=>a.fecha.localeCompare(b.fecha));
   const sum=k=>co.reduce((s,c)=>s+(muNum(c[k])||0),0);
-  let h='<div class="ficha"><div class="fhdr"><div class="fdot" style="background:'+p.color+'"></div><div class="ftitle">'+p.nombre+'</div></div>';
+  let h='<div class="ficha"><div class="fhdr"><div class="fdot" style="background:'+p.color+'"></div><div class="ftitle">'+p.nombre+'</div></div>'+sigpacHTML(p.id);
   // Datos fijos
   const campos=esAz?['superficie','bulbos','anio','origen','riego','notas']:['variedad','arboles','marco','anio','ha','riego','notas'];
   h+='<details><summary class="fx-sum">'+(esAz?'🌸':'🫒')+' Datos fijos</summary><div class="fgrid" style="margin-top:8px">'+
